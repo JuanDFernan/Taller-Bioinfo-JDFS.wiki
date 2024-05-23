@@ -1,2 +1,2 @@
 Aquí se encuentra la wiki con las respectivas secciones correspondientes: Expresión diferencia y Filogenómica
-- Juan Diego Fernández
+Por Juan Diego Fernández
