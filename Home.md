@@ -1,1 +1,1 @@
-Welcome to the Taller-Bioinfo- wiki!
+Aquí se encuentra la wiki con las respectivas secciones correspondientes: Expresión diferencia y Filogenómica
