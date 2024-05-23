@@ -4,11 +4,13 @@ Para este análisis se realizó diferentes árboles filogenéticos a partir de d
 Posteriormente se realizaron los arboles a continuación:
 
 
-## Árbol Partitioned
-
+## Árboles de máxima verosimilitud
+Inicialmente se realizó un
+### Árbol partitioned
+ 
 ![partitioned treefile](https://github.com/JuanDFernan/Taller-Bioinfo-/assets/104547468/cf3d61e7-20b0-47f9-ad95-554da2b650cf)
 
-## Árbol Unpartitioned
+### Árbol Unpartitioned
 
 ![unpartitioned](https://github.com/JuanDFernan/Taller-Bioinfo-/assets/104547468/02e4541e-e0b4-467f-ab85-5c2cfe9f88f6)
 
