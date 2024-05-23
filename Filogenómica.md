@@ -1,4 +1,8 @@
 # Sección filogenómica
+Para este análisis se realizó diferentes árboles filogenéticos a partir de datos provenientes de este [artículo ](https://doi.org/10.1093/sysbio/syw057), correspondientes a datos genómicos de tetrápodos y sus parientes cercanos. Para el análisis realizado, se hallaron regiones ortólogas con Orthofinder, se realizó un filtraje de calidad con PREQUAL, se alinearon las secuencias con MAFFT y finalmente se concatenaron con FASconCAT. 
+
+Posteriormente se realizaron los arboles a continuación:
+
 
 ## Árbol Partitioned
 
