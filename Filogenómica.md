@@ -8,12 +8,14 @@ Posteriormente se realizaron los arboles a continuación:
 Con el objetivo de comparar los resultados obtenidos mediante dos metodologías diferentes, se realizaron árboles siguiendo dos análisis (partitioned y unpartitioned), estos pueden ser encontrados a continuación: 
 ### Árbol partitioned
 Este primer árbol de máxima verosimilitud se realizó sin tener en cuenta (o sin especificarse) las divisiones por genes de las secuencias concatenadas, obteniendo el siguiente árbol:
-![partitioned treefile](https://github.com/JuanDFernan/Taller-Bioinfo-/assets/104547468/cf3d61e7-20b0-47f9-ad95-554da2b650cf)
+![partitioned treefile](https://github.com/JuanDFernan/Taller-Bioinfo-JDFS/assets/104547468/34bcf9c6-a5d0-4b70-8192-383a628f4806)
+
 
 
 ### Árbol Unpartitioned
 
-![unpartitioned](https://github.com/JuanDFernan/Taller-Bioinfo-/assets/104547468/02e4541e-e0b4-467f-ab85-5c2cfe9f88f6)
+![unpartitioned treefile](https://github.com/JuanDFernan/Taller-Bioinfo-JDFS/assets/104547468/142fdad9-ddfb-4276-895b-21c9a7fabf88)
+
 
 ## Árbol Coalescencia 
 
