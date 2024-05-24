@@ -54,3 +54,5 @@ A continuación los volcano plots de todas las comparaciones a realizar.
 6. Comparación log vs plat 
 
 ![](https://github.com/JuanDFernan/Taller-Bioinfo-/blob/main/log_plat.jpg)
+
+_Fin_
