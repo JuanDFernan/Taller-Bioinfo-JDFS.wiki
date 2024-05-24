@@ -24,11 +24,12 @@ Se puede observar como el tratamiento que cuenta con la comparación que muestra
 
 ## Heatmap 
 
-Posteriormente se realizó un mapa de calor, en el cual se observa 
+Posteriormente se realizó un mapa de calor, en el cual se observa la variabilidad de la expresión de cada gen a analizado para cada tratamiento, siendo posible notar los genes más y menos expresados para cada tratamiento, aparte de ver como cambia esta expresión entre estos, las regiones mas brillantes correspondes a las más expresadas, mientras que las más rojas menos. Por ejemplo, para hs, se ve una notable sobreexpresión del ensamblaje TRINITY_DN23, mientras que una baja de DN48 y DN40.
+
 ![](https://github.com/JuanDFernan/Taller-Bioinfo-/blob/main/Heatmap.jpg)
 
 ## Volcano plots
-
+Por ultimo se realizó volcano plots para cada comparación entre tratamientos, mientras más a la izquierda o derecha se encuentra un punto representa la diferencia 
 1. Comparación ds vs hs 
 
 ![](https://github.com/JuanDFernan/Taller-Bioinfo-/blob/main/vol_dshs.jpg)
