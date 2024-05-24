@@ -29,7 +29,7 @@ Posteriormente se realizó un mapa de calor, en el cual se observa la variabilid
 ![](https://github.com/JuanDFernan/Taller-Bioinfo-/blob/main/Heatmap.jpg)
 
 ## Volcano plots
-Por ultimo se realizó volcano plots para cada comparación entre tratamientos, mientras más a la izquierda o derecha  (eje x) se encuentra un punto representa si este está subexpresado o sobrexpresado (respectivamente), mientras que su movimiento en el eje y refleja la significancia de esta diferencia. 
+Por ultimo se realizó volcano plots para cada comparación entre tratamientos, mientras más a la izquierda o derecha  (eje x) se encuentra un punto representa si este está subexpresado o sobrexpresado (respectivamente), siendo cercanos a 0 los que no cuentan con una expresión diferencial considerable, mientras que su movimiento en el eje y refleja la significancia de esta diferencia. 
 A continuación los volcano plots de todas las comparaciones a realizar.  
 1. Comparación ds vs hs 
 
