@@ -1,8 +1,15 @@
+## Metodología 
+
+En esta sección se realizó un análisis de expresión diferencial con trancriptomas de levadura, realizando filtrado y limpiado de las lecturas, con el posterior ensamblaje de los trasncriptomas y con la comparación de la expresión. 
+
 ## Multidimensional scaling (MDS)
 
 ![](https://github.com/JuanDFernan/Taller-Bioinfo-/blob/main/MDS.jpg)
 
+En el estudio se realizan 4 tratamientos: crecimiento logarítmico (Sp_log), fase de meseta (Sp_plat), choque térmico (Sp_hs), y crecimiento diáuxico (Sp_ds). Inicialmente se realizó un PCA para analizar la varianza explicada de las variables, explicando un 63% de esta la dim1 y un 27% la dim2. La varianza por la dim1 son muy observables entre plat y log, siendo el principal componente que explica su varianza, ya la dim2 los afecta de manera relativamente similar. log se ve afectada relativamente más que los demás tratamientos. hs se ve afectada por la dim1 y no por la dim2, mientras que lo contrario ocurre con plat. 
+
 ## Tabla con valores de comparación de la expresión
+Para iniciar el análisis de expresión, se mostraron los resultados en una tabla, reflejando genes sobre o subexpresados para cada comparación (4 tratamientos = 6 comparaciones posibles):
 
 | Tratamiento | Subexpresado   | Sobreexpresado  | No significantes |
 |----------|----------|--------|-------|
@@ -12,10 +19,12 @@
 |hs vs plat|        93      |        71       |        157       | 
 |ds vs plat|        90      |        76       |        155       |      
 |log vs plat|       113      |        84       |        124       |    
----------------------------------------------------------------------
+
+Se puede observar como el tratamiento que cuenta con la comparación que muestra una mayor diferenciación en perfiles de expresión es log vs plat, la cual muestra la menor cantidad de diferencias de expresión no significativas, mientras que los más similares fueron hs y log, con la mayor cantidad relativa de genes siendo expresados sin diferencias significativas.  
 
 ## Heatmap 
 
+Posteriormente se realizó un mapa de calor, en el cual se observa 
 ![](https://github.com/JuanDFernan/Taller-Bioinfo-/blob/main/Heatmap.jpg)
 
 ## Volcano plots
