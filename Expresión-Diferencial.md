@@ -2,6 +2,18 @@
 
 ![](https://github.com/JuanDFernan/Taller-Bioinfo-/blob/main/MDS.jpg)
 
+## Tabla con valores de comparación de la expresión
+
+| Tratamiento | Subexpresado   | Sobreexpresado  | No significantes |
+|----------|----------|--------|-------|
+|hs vs ds|        70      |        82       |        169       |
+|hs vs log|        65      |        78       |        178       |
+|ds vs log|        70      |        82       |        169       |  
+|hs vs plat|        93      |        71       |        157       | 
+|ds vs plat|        90      |        76       |        155       |      
+|log vs plat|       113      |        84       |        124       |    
+---------------------------------------------------------------------
+
 ## Heatmap 
 
 ![](https://github.com/JuanDFernan/Taller-Bioinfo-/blob/main/Heatmap.jpg)
